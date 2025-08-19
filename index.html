@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="_css/style.css">
+    <title>Testes de javascript</title>
+</head>
+<body>
+    <p id="titulo">Exercício 04</p>
+    <button type="button" class="botaoInicial" style="background-color: green; color: white;" onclick="mostrarTexto('Confirmado!!!', 'texto')">Confimar</button>
+    <button type="button" class="botaoInicial" style="background-color: red; color: white;" onclick="mostrarTexto('Cancelado!!!', 'texto')">Cancela</button>
+    <button type="button" class="botaoInicial" style="background-color: yellow; color: black;" onclick="mostrarTexto('Limpo!!!', 'texto')">Limpa</button>
+    <p id="texto"></p>
+    <div id="principal">
+        <p id="texto2"></p>
+        <img src="_imagens/criadorJs.jpg" alt="" width="700px" onclick="mostrarTexto('Criador do JavaScript', 'textoImagem')">
+        <p id="textoImagem"></p>
+        <button type="button" onclick="mostrarTexto('Imprimido', 'textoPrint'); window.print()">Imprimir</button>
+        <p id="textoPrint"></p>
+    </div>
+    <script>
+        document.getElementById("texto2").innerHTML = document.title
+        function mostrarTexto(texto, lugar) {
+            let idTexto = document.getElementById(lugar);
+            // idTexto.style.border = 'solid purple 2px';
+            idTexto.innerHTML = texto;
+        }
+    </script>
+</body>
+</html>
